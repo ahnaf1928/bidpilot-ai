@@ -1,0 +1,6 @@
+{
+  "name": "BidPilot AI",
+  "description": "AI Grant & RFP Response Automation Platform for NGOs and SMBs bidding on donor grants, Bangladesh e-GP tenders, and enterprise RFPs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
